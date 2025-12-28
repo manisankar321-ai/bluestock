@@ -1,0 +1,76 @@
+{
+  "ipos": [
+    {
+      "id": "1",
+      "companyName": "TechVision Solutions Ltd",
+      "sector": "Technology",
+      "openDate": "2025-02-15",
+      "closeDate": "2025-02-20",
+      "listingDate": "2025-02-25",
+      "priceRange": {
+        "min": 250,
+        "max": 280
+      },
+      "lotSize": 50,
+      "issueSize": "₹1,200 Cr",
+      "description": "Leading AI and machine learning solutions provider with strong growth prospects in enterprise automation and digital transformation.",
+      "logo": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=64&h=64",
+      "status": "upcoming",
+      "gmp": 45,
+      "leadManagers": ["ICICI Securities", "Kotak Mahindra Capital"],
+      "registrar": "Link Intime India",
+      "rhpLink": "https://example.com/techvision-rhp.pdf",
+      "minInvestment": 14000,
+      "rating": 4.5,
+      "featured": true
+    },
+    {
+      "id": "2",
+      "companyName": "GreenEnergy Corp",
+      "sector": "Energy",
+      "openDate": "2025-02-10",
+      "closeDate": "2025-02-15",
+      "listingDate": "2025-02-20",
+      "priceRange": {
+        "min": 180,
+        "max": 220
+      },
+      "lotSize": 75,
+      "issueSize": "₹800 Cr",
+      "description": "Renewable energy company focusing on solar and wind power generation across India with sustainable energy solutions.",
+      "logo": "https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg?auto=compress&cs=tinysrgb&w=64&h=64",
+      "status": "open",
+      "subscriptionRatio": 2.5,
+      "gmp": 25,
+      "leadManagers": ["Axis Capital", "SBI Capital Markets"],
+      "registrar": "KFin Technologies",
+      "rhpLink": "https://example.com/greenenergy-rhp.pdf",
+      "minInvestment": 16500,
+      "rating": 4.2
+    },
+    {
+      "id": "3",
+      "companyName": "MediCare Diagnostics",
+      "sector": "Healthcare",
+      "openDate": "2025-03-01",
+      "closeDate": "2025-03-05",
+      "listingDate": "2025-03-10",
+      "priceRange": {
+        "min": 320,
+        "max": 350
+      },
+      "lotSize": 40,
+      "issueSize": "₹950 Cr",
+      "description": "A leading diagnostics chain with a pan-India presence, offering advanced pathology and radiology services.",
+      "logo": "https://images.pexels.com/photos/3952232/pexels-photo-3952232.jpeg?auto=compress&cs=tinysrgb&w=64&h=64",
+      "status": "upcoming",
+      "gmp": 60,
+      "leadManagers": ["HDFC Bank", "Edelweiss Financial"],
+      "registrar": "Cameo Corporate Services",
+      "rhpLink": "https://example.com/medicare-rhp.pdf",
+      "minInvestment": 14000,
+      "rating": 4.7,
+      "featured": false
+    }
+  ]
+}
